@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results skipped="0" failed="0" ignored="0" total="15" passed="15">
+  <reporter-output>
+  </reporter-output>
+  <suite name="OnlineBankingSuite" duration-ms="80822" started-at="2021-09-14T12:05:18 IST" finished-at="2021-09-14T12:06:39 IST">
+    <groups>
+    </groups>
+    <test name="OnlineBankingTest" duration-ms="80822" started-at="2021-09-14T12:05:18 IST" finished-at="2021-09-14T12:06:39 IST">
+      <class name="com.banking.qa.testcases.TransferFundPageTest">
+        <test-method status="PASS" signature="setup()[pri:0, instance:com.banking.qa.testcases.TransferFundPageTest@4923ab24]" name="setup" is-config="true" duration-ms="5159" started-at="2021-09-14T12:06:20 IST" finished-at="2021-09-14T12:06:25 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method status="PASS" signature="transferFundspage_Validation()[pri:1, instance:com.banking.qa.testcases.TransferFundPageTest@4923ab24]" name="transferFundspage_Validation" duration-ms="1923" started-at="2021-09-14T12:06:25 IST" finished-at="2021-09-14T12:06:27 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- transferFundspage_Validation -->
+        <test-method status="PASS" signature="transferAmount()[pri:2, instance:com.banking.qa.testcases.TransferFundPageTest@4923ab24]" name="transferAmount" duration-ms="760" started-at="2021-09-14T12:06:27 IST" finished-at="2021-09-14T12:06:28 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- transferAmount -->
+        <test-method status="PASS" signature="amountValidation()[pri:3, instance:com.banking.qa.testcases.TransferFundPageTest@4923ab24]" name="amountValidation" duration-ms="102" started-at="2021-09-14T12:06:28 IST" finished-at="2021-09-14T12:06:28 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- amountValidation -->
+        <test-method status="PASS" signature="fromAcctValidation()[pri:4, instance:com.banking.qa.testcases.TransferFundPageTest@4923ab24]" name="fromAcctValidation" duration-ms="61" started-at="2021-09-14T12:06:28 IST" finished-at="2021-09-14T12:06:28 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fromAcctValidation -->
+        <test-method status="PASS" signature="toAcctValidation()[pri:4, instance:com.banking.qa.testcases.TransferFundPageTest@4923ab24]" name="toAcctValidation" duration-ms="53" started-at="2021-09-14T12:06:28 IST" finished-at="2021-09-14T12:06:28 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- toAcctValidation -->
+        <test-method status="PASS" signature="tearDown()[pri:0, instance:com.banking.qa.testcases.TransferFundPageTest@4923ab24]" name="tearDown" is-config="true" duration-ms="724" started-at="2021-09-14T12:06:28 IST" finished-at="2021-09-14T12:06:29 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.banking.qa.testcases.TransferFundPageTest -->
+      <class name="com.banking.qa.testcases.AccountInformationpageTest">
+        <test-method status="PASS" signature="setup()[pri:0, instance:com.banking.qa.testcases.AccountInformationpageTest@44c8afef]" name="setup" is-config="true" duration-ms="4756" started-at="2021-09-14T12:06:29 IST" finished-at="2021-09-14T12:06:34 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method status="PASS" signature="debitAmtValidation()[pri:1, instance:com.banking.qa.testcases.AccountInformationpageTest@44c8afef]" name="debitAmtValidation" duration-ms="2337" started-at="2021-09-14T12:06:34 IST" finished-at="2021-09-14T12:06:36 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- debitAmtValidation -->
+        <test-method status="PASS" signature="creditAmtValidation()[pri:2, instance:com.banking.qa.testcases.AccountInformationpageTest@44c8afef]" name="creditAmtValidation" duration-ms="799" started-at="2021-09-14T12:06:36 IST" finished-at="2021-09-14T12:06:37 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- creditAmtValidation -->
+        <test-method status="PASS" signature="clickonSingoff()[pri:3, instance:com.banking.qa.testcases.AccountInformationpageTest@44c8afef]" name="clickonSingoff" duration-ms="1180" started-at="2021-09-14T12:06:37 IST" finished-at="2021-09-14T12:06:38 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickonSingoff -->
+        <test-method status="PASS" signature="tearDown()[pri:0, instance:com.banking.qa.testcases.AccountInformationpageTest@44c8afef]" name="tearDown" is-config="true" duration-ms="736" started-at="2021-09-14T12:06:38 IST" finished-at="2021-09-14T12:06:39 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.banking.qa.testcases.AccountInformationpageTest -->
+      <class name="com.banking.qa.testcases.HomePageTest">
+        <test-method status="PASS" signature="setup()[pri:0, instance:com.banking.qa.testcases.HomePageTest@27f723]" name="setup" is-config="true" duration-ms="4792" started-at="2021-09-14T12:06:12 IST" finished-at="2021-09-14T12:06:17 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method status="PASS" signature="acctSelection()[pri:1, instance:com.banking.qa.testcases.HomePageTest@27f723]" name="acctSelection" duration-ms="2127" started-at="2021-09-14T12:06:17 IST" finished-at="2021-09-14T12:06:19 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- acctSelection -->
+        <test-method status="PASS" signature="accountValidation()[pri:2, instance:com.banking.qa.testcases.HomePageTest@27f723]" name="accountValidation" duration-ms="53" started-at="2021-09-14T12:06:19 IST" finished-at="2021-09-14T12:06:19 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- accountValidation -->
+        <test-method status="PASS" signature="dateValidation()[pri:3, instance:com.banking.qa.testcases.HomePageTest@27f723]" name="dateValidation" duration-ms="57" started-at="2021-09-14T12:06:19 IST" finished-at="2021-09-14T12:06:19 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- dateValidation -->
+        <test-method status="PASS" signature="tearDown()[pri:0, instance:com.banking.qa.testcases.HomePageTest@27f723]" name="tearDown" is-config="true" duration-ms="762" started-at="2021-09-14T12:06:19 IST" finished-at="2021-09-14T12:06:20 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.banking.qa.testcases.HomePageTest -->
+      <class name="com.banking.qa.testcases.LoginPageTest">
+        <test-method status="PASS" signature="setup()[pri:0, instance:com.banking.qa.testcases.LoginPageTest@467aecef]" name="setup" is-config="true" duration-ms="17843" started-at="2021-09-14T12:05:18 IST" finished-at="2021-09-14T12:05:36 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method status="PASS" signature="AltoroMutualLogoTest()[pri:1, instance:com.banking.qa.testcases.LoginPageTest@467aecef]" name="AltoroMutualLogoTest" duration-ms="291" started-at="2021-09-14T12:05:36 IST" finished-at="2021-09-14T12:05:36 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AltoroMutualLogoTest -->
+        <test-method status="PASS" signature="tearDown()[pri:0, instance:com.banking.qa.testcases.LoginPageTest@467aecef]" name="tearDown" is-config="true" duration-ms="808" started-at="2021-09-14T12:05:36 IST" finished-at="2021-09-14T12:05:37 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method status="PASS" signature="setup()[pri:0, instance:com.banking.qa.testcases.LoginPageTest@467aecef]" name="setup" is-config="true" duration-ms="10489" started-at="2021-09-14T12:05:37 IST" finished-at="2021-09-14T12:05:47 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method status="PASS" signature="tabValidationTest()[pri:2, instance:com.banking.qa.testcases.LoginPageTest@467aecef]" name="tabValidationTest" duration-ms="749" started-at="2021-09-14T12:05:47 IST" finished-at="2021-09-14T12:05:48 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tabValidationTest -->
+        <test-method status="PASS" signature="tearDown()[pri:0, instance:com.banking.qa.testcases.LoginPageTest@467aecef]" name="tearDown" is-config="true" duration-ms="2296" started-at="2021-09-14T12:05:48 IST" finished-at="2021-09-14T12:05:50 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method status="PASS" signature="setup()[pri:0, instance:com.banking.qa.testcases.LoginPageTest@467aecef]" name="setup" is-config="true" duration-ms="9194" started-at="2021-09-14T12:05:50 IST" finished-at="2021-09-14T12:06:00 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method status="PASS" signature="login_Failed_Msg_Test()[pri:3, instance:com.banking.qa.testcases.LoginPageTest@467aecef]" name="login_Failed_Msg_Test" duration-ms="1947" started-at="2021-09-14T12:06:00 IST" finished-at="2021-09-14T12:06:02 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login_Failed_Msg_Test -->
+        <test-method status="PASS" signature="tearDown()[pri:0, instance:com.banking.qa.testcases.LoginPageTest@467aecef]" name="tearDown" is-config="true" duration-ms="3672" started-at="2021-09-14T12:06:02 IST" finished-at="2021-09-14T12:06:05 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method status="PASS" signature="setup()[pri:0, instance:com.banking.qa.testcases.LoginPageTest@467aecef]" name="setup" is-config="true" duration-ms="5165" started-at="2021-09-14T12:06:05 IST" finished-at="2021-09-14T12:06:10 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method status="PASS" signature="loginTest()[pri:4, instance:com.banking.qa.testcases.LoginPageTest@467aecef]" name="loginTest" duration-ms="1099" started-at="2021-09-14T12:06:10 IST" finished-at="2021-09-14T12:06:11 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method status="PASS" signature="tearDown()[pri:0, instance:com.banking.qa.testcases.LoginPageTest@467aecef]" name="tearDown" is-config="true" duration-ms="780" started-at="2021-09-14T12:06:11 IST" finished-at="2021-09-14T12:06:12 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.banking.qa.testcases.LoginPageTest -->
+    </test> <!-- OnlineBankingTest -->
+  </suite> <!-- OnlineBankingSuite -->
+</testng-results>
